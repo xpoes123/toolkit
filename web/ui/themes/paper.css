@@ -18,4 +18,7 @@
   --cat-1: #3d6f94; --cat-2: #9a5a34; --cat-3: #2f7a6c; --cat-4: #7d528c;
   --cat-5: #6b7530; --cat-6: #a34d63; --cat-7: #4c58a0; --cat-8: #85683b;
   --div-neg-2: #3f7a3a; --div-neg-1: #9cbb94; --div-mid: #ddd7c8; --div-pos-1: #d9a59e; --div-pos-2: #b23a2e;
+  --act-fold: #3d6f94; --act-check: #4f7f52; --act-call: #3f7a3a; --act-bet-1: #b0803a; --act-bet-2: #a85a30;
+  --act-bet-3: #94402c; --act-raise: #7a2c2a; --act-allin: #5a1a24;
+  --suit-c: #2f7a3a; --suit-d: #2c5f9e; --suit-h: #b8322a; --suit-s: #1f1d18;
 }

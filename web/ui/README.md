@@ -22,6 +22,7 @@ Tokens → primitives → components, mirroring Ryu's layering for plain-HTML to
 - Controls: `.ui-seg` (segmented, `aria-pressed`), `.ui-btn--lg` (44px), `--quiet`, `--solid`, `.ui-check`, `.ui-select`.
 - Data: `.ui-bar` (`--v` fill, `--m` marker), `.ui-stackbar`, `.ui-spark`, `.ui-heat` (calendar heatmap), `.ui-dtable` + `.ui-depth`, `.ui-scroll` (tables scroll inside, never the page). Layout: `.ui-cols` / `__main` / `__side`.
 - Colors: gold `--accent` marks only the primary action or current focus; `--ok`/`--bad` (`.ui-pos`/`.ui-neg`) only for deltas and over/under; balances stay `--text`. Categories use `--cat-1..8`; `--div-*` is a diverging ramp; `--pink` is for streaks/celebration; `--surface-3` is the raised surface.
+- Poker (plo-lab): `--act-fold/check/call/bet-1/bet-2/bet-3/raise/allin` is an ordered action ramp (passive cool to aggressive oxblood); `--suit-c/d/h/s` is a 4-colour deck.
 - Radii: only `--radius-sm|--radius|--radius-lg|--radius-xl|--radius-pill` (check.sh enforces).
 - Densities on `<html data-density>`: `terminal` (mono, square, tight; `.ui-ticker`, `.ui-panels`, `.ui-alert`) and `simple` (rounded, big; `.ui-hero`, `.ui-tile`, `.ui-deck`, `.ui-callout`). Phones stay 44px-tappable in both.
 

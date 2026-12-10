@@ -26,6 +26,10 @@
   --div-neg-2: #8fb573; --div-neg-1: #5f7a52; --div-mid: #2a2933; --div-pos-1: #8a4c48; --div-pos-2: #cc6a62;
   /* legacy aliases (tokyo-night era names) */
   --blue: var(--accent); --green: var(--ok); --red: var(--bad); --yellow: var(--warn);
+  /* poker: action ramp (fold cool -> passive green -> bets copper/rust -> raise/all-in oxblood) and a 4-colour deck */
+  --act-fold: #6f93b3; --act-check: #6f9a72; --act-call: #8fb573; --act-bet-1: #c9a06a; --act-bet-2: #c47e52;
+  --act-bet-3: #b0583f; --act-raise: #8e3b3a; --act-allin: #6b2531;
+  --suit-c: #7fb07a; --suit-d: #6fa0d0; --suit-h: #d9655c; --suit-s: #e8e3d8;
 }
 /* Terminal density sits on a deeper black. */
 :root[data-density="terminal"], [data-theme="davidj"][data-density="terminal"] { --bg: #0f0e13; --surface-2: #14131a; }
